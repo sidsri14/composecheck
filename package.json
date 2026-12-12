@@ -1,0 +1,32 @@
+{
+  "name": "composecheck",
+  "version": "0.1.0",
+  "description": "Audit Docker Compose files for risky defaults: latest images, privileged mode, exposed DB ports, plaintext secrets, no restart policy",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "composecheck": "bin/composecheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "docker",
+    "compose",
+    "security",
+    "audit",
+    "containers",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}

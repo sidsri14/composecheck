@@ -1,0 +1,12 @@
+services:
+  web:
+    image: "app:latest"
+    privileged: true
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=hunter2secret
+    volumes:
+      - ./html:/usr/share/nginx/html
+      - /var/run/docker.sock:/var/run/docker.sock
+# EXAMPLE ONLY - DO NOT USE

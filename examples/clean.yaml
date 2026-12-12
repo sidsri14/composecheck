@@ -1,0 +1,10 @@
+services:
+  web:
+    image: "app:1.4.2"
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - POSTGRES_PASSWORD=${PG_PASS:?missing}
+    volumes:
+      - ./html:/usr/share/nginx/html:ro
